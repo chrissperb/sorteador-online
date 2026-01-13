@@ -46,7 +46,7 @@ Como o projeto utiliza **ES6 Modules**, ele precisa ser servido via HTTP (não f
 - Clone este repositório:
 
 ```Bash
-git clone [https://github.com/chrissperb/sorteador-online](https://github.com/chrissperb/sorteador-online)
+git clone https://github.com/chrissperb/sorteador-online
 ```
 - Abra a pasta no VS Code.
 
