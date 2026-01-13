@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador Unicred - Time Conta Corrente</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sorteio Digital</h1>
+            <p class="subtitle">Time Conta Corrente</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="namesInput">Participantes (um por linha):</label>
+                <textarea id="namesInput" placeholder="Cole a lista de nomes aqui..."></textarea>
+            </div>
+
+            <div class="controls">
+                <label class="checkbox-container">
+                    <input type="checkbox" id="removeWinner">
+                    <span class="checkmark"></span>
+                    Remover sorteado da lista
+                </label>
+                <button id="drawBtn" class="btn-primary">Processar Sorteio</button>
+            </div>
+
+            <div id="resultArea" class="result-hidden">
+                <div class="bank-loader">
+                    <span id="loadingText">Autenticando...</span>
+                </div>
+                <h2 id="winnerDisplay"></h2>
+            </div>
+        </main>
+    </div>
+    
+    <script type="module" src="app.js"></script>
+</body>
+</html>

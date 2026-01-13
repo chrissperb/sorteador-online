@@ -1,0 +1,122 @@
+:root {
+    /* Paleta aproximada Unicred */
+    --primary-color: #00594f; /* Verde Escuro Institucional */
+    --accent-color: #7ac143;  /* Verde Claro/Vibrante */
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    width: 600px;
+    text-align: center;
+    border-top: 6px solid var(--primary-color);
+}
+
+header h1 {
+    color: var(--primary-color);
+    margin-bottom: 0.2rem;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+    box-sizing: border-box; /* Garante que o padding não estoure a largura */
+}
+
+textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.controls {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 1rem;
+}
+
+.btn-primary:hover {
+    background-color: #00423a;
+}
+
+/* Checkbox estilizado */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Área de Resultado */
+#resultArea {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #f0f7f6;
+    border-radius: 8px;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-hidden {
+    display: none !important; /* Esconde até ser chamado */
+}
+
+#winnerDisplay {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 800;
+}
+
+/* Animação Bancária */
+.bank-loader {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
